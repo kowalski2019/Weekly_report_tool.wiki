@@ -1,13 +1,13 @@
 
 <center> **Wochenberichtstool Benutzeranleitung** </center>
 
-# Einführung
+#Einführung
 
 Das Wochenberichtstool wurde in Sommer 2020 in Rahmen des SWTP-Projekts entwickelt, damit Zeiterfassungen pro Studenten effizient aufgeteilt werden.
 Das Tool liest eine bestimmte CSV-Datei ein und ordnet die Stunden,Vorgänge und Komponente jeder Person jeweils in ihr Blatt zu.
 Es wurde mit der Skriptsprache VBA (Visual Basic Application) entwickelt.
 
-# Portabilität des Tools
+#Portabilität des Tools
 
     ## Linux-Umgebung
      Das Tool hat auf diesem System die besten Leistungen mit LibreOffice, weil es auf
@@ -23,22 +23,22 @@ Es wurde mit der Skriptsprache VBA (Visual Basic Application) entwickelt.
                    gehört. Dafür wird das Software " **LibreOffice** " verwendet. 
 
 
-# Die lesbaren Dateien
+#Die lesbaren Dateien
     Nur CSV-Dateien aus der Jira-Webanwendung sind zugelassen.
 
-# Jira
-    ## Was ist Jira ?
-    ## Wie wird die richtige CSV-Datei aus Jira exportiert?
-    ## Das Aussehen der Datei
+#Jira
+    ##Was ist Jira ?
+    ##Wie wird die richtige CSV-Datei aus Jira exportiert?
+    ##Das Aussehen der Datei
 
-# Wie wird ein neues Projekt mit dem Tool erstellt?
+#Wie wird ein neues Projekt mit dem Tool erstellt?
     Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht.
 
-# Wichtig über das Tool zu wissen
+#Wichtig über das Tool zu wissen
     - Die Blätter " **Team** ", " **home** " und " **Summary** " dürfen nicht gelöscht werden.
     - Es darf keine weitere Sheets(Blätters) erstellt werden außer die, die vom Tool erstellt worden.
 
-# Software-Funktionen
+#Software-Funktionen
 
  - Die Datein werden Wochentlich importiert.
  - Das Tool merkt sich die Eröffnung der CSV-Datein bzw: ob es ein ertes Import.</br>
@@ -49,7 +49,7 @@ Es wurde mit der Skriptsprache VBA (Visual Basic Application) entwickelt.
  - eine Person oder mehere Personen können gelöscht werden,</br>seine(ihre) gearbeite Stunden bleiben Trotzdem im Projekt fest.
  - Das ganze Projekt kann gelöscht werden, indem man auf die Taste " **REFRESH** " drückt.
 
- # Tipps & Infos
+ #Tipps & Infos
  
     - Wenn Sie sich der QuelleCode ansehen möchte, kann das VBA-IDE(Integrierte Entwicklungsumgebung) mit dieser Taste-Kombination
      " **Alt + F11** " aufgemacht werden.
