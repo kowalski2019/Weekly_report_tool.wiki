@@ -23,17 +23,16 @@ gehört. Dafür wird die Software " **LibreOffice** " verwendet.
 ## Software-Funktionen
 
  - Die Dateien werden wöchentlich importiert.
- - Das Tool merkt sich die Eröffnung der CSV-Datein bzw: ob es ein ertes Import.</br>
-    dadurch weißt es, ob es ein neues Projekt ist oder nicht. 
+ - Das Tool stellt automatisch fest, ob bereits Daten importiert wurden oder nicht. Falls noch keine Daten importiert wurden, wird das Projekt initialisiert.
  - Die Personen Sheets (Blätter) werden automatisch erstellt.
- - Es Prüft immer bei einem Import die Namen der Personen, die aktuell an dem Projekt teilnehmen. Wenn ein neuer Name bzw. eine neue Benutzerkennung in der CSV Datei auftaucht (also eine neue Person sich dem Projekt anschließt), fügt das Tool automatisch die neue Person hinzu.
+ - Das Tool prüft bei einem Import immer die Namen der Personen, die aktuell an dem Projekt teilnehmen. Wenn ein neuer Name bzw. eine neue Benutzerkennung in der CSV Datei auftaucht (also eine neue Person sich dem Projekt anschließt), fügt das Tool automatisch die neue Person hinzu.
  - Die letzte importierte Woche kann gelöscht werden.
  - Eine oder mehrere Personen können gelöscht werden. Die gearbeiteten Stunden bleiben trotzdem im Projekt enthalten.
  - Das ganze Projekt kann gelöscht werden, indem man auf die Taste " **REFRESH** " drückt.
 
 
 ## Die importierbaren Dateien
-Nur CSV-Dateien aus der Jira-Webanwendung können eingelesen werden. Das Tool ist dafür ausgelegt Dateien, welche aus Jira exportiert wurden, einzulesen. Hier wurde die Zeiterfassung in Jira mit Hilfe der Erweiterung "Tempo" durchgeführt.
+Nur CSV-Dateien aus der Jira-Webanwendung können eingelesen werden. Das Tool ist dafür ausgelegt, Dateien, welche aus Jira exportiert wurden, einzulesen. Hier wurde die Zeiterfassung in Jira mithilfe der Erweiterung "Tempo" durchgeführt.
 
 ## Jira
 ### Export der CSV-Datei in Jira 
@@ -45,7 +44,7 @@ Nun wird folgende Seite angezeigt. Hier kann nun ein neuer Bericht erstellt werd
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/NeuenBerichtErstellen.png)
 
-Beim Erstellen eines neuen Berichtes muss ausgeählt werden nach welchen Parametern gruppiert werden soll. Hier wurde zuerst nach "Projekt", dann nach "Benutzer" und dann noch nach "Vorgänge" gruppiert.
+Beim Erstellen eines neuen Berichtes, muss ausgewählt werden nach welchen Parametern gruppiert werden soll. Hier wurde zuerst nach "Projekt", dann nach "Benutzer" und dann noch nach "Vorgänge" gruppiert.
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/BerichtParameter.png)
 
@@ -64,12 +63,12 @@ Nun müssen die gewählten Daten noch exportiert werden. Hierfür muss auf den E
 ## Bedienung des Tools
 
 ### Wie wird ein neues Projekt mit dem Tool erstellt?
-Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht. Zu Beginn existieren nur die Blätter "home", "Team" und "Summary". "Team" und "Summary" sind zunächst leer. Sobald die erste CSV-Datei importiert wurde füllen sich diese beiden Blätter mit Daten und es werden Blätter für alle Personen, für die in der CSV Datei Arbeitsstunden enthalten sind, werden erzeugt.
+Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht. Zu Beginn existieren nur die Blätter "home", "Team" und "Summary". "Team" und "Summary" sind zunächst leer. Sobald die erste CSV-Datei importiert wurde, füllen sich diese beiden Blätter mit Daten und es werden Blätter für alle Personen, für die in der CSV Datei Arbeitsstunden enthalten sind, werden erzeugt.
 
 ### Bedienung
 #### Home Sheet
 Auf dem Home Sheet stehen für die verschiedenen Funktionen Buttons zur Verfügung. Mit "Update Sheets" kann eine neue CSV Datei, welche aus Jira exportiert wurde, importiert werden. Hierbei wird davon ausgegangen, dass die CSV Datei die Daten von einer Woche enthält. Die Wochennummerierung ist aufsteigend und beginnt bei 1. Mit jeder neu importierten CSV Datei wird eine Woche hinzugefügt.
-Mit "Remove Last Week" können die Daten der letzten Woche wieder gelöscht werden. Dies ist nützlich wenn beispielsweise ausversehen die falsche CSV Datei importiert wurde.
+Mit "Remove Last Week" können die Daten der letzten Woche wieder gelöscht werden. Dies ist nützlich, wenn beispielsweise aus Versehen die falsche CSV Datei importiert wurde.
 Mit "Remove a Person's Sheet" kann das Blatt einer Person gelöscht werden.
 Mit "Refresh" werden alle importierten Daten gelöscht. Alle Blätter von Personen werden gelöscht.
 
@@ -77,7 +76,7 @@ Mit "Refresh" werden alle importierten Daten gelöscht. Alle Blätter von Person
 
 
 #### Student Sheet
-Dieses Blatt enthält die Arbeitsstuden einer Person unterteilt nach den Wochen. Je Woche werden die Gesamtarbeitsstunden, die Stunden je Komponente und die Stunden je Vorgang berechnet und dargestellt.
+Dieses Blatt enthält die Arbeitsstunden einer Person, unterteilt nach den Wochen. Je Woche werden die Gesamtarbeitsstunden, die Stunden je Komponente und die Stunden je Vorgang berechnet und dargestellt.
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Student_Sheet.png)
 
@@ -88,7 +87,7 @@ Hier werden die Arbeitsstunden des gesamten Teams für die jeweilige Woche darge
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Team_Sheet.png)
 
 #### Summary Sheet
-Hier werden die Arbeitsstunden, welche bereits insgesamt in dem Projekt gearbeitet wurden, dargestellt. Zum einen werden die Gesamtarbeitsstunden pro Person und pro Komponent angzeeigt und zum anderen die Gesamtarbeitsstunden.
+Hier werden die Arbeitsstunden, welche bereits insgesamt in dem Projekt gearbeitet wurden, dargestellt. Zum einen werden die Gesamtarbeitsstunden pro Person und pro Komponente angezeigt und zum anderen die Gesamtarbeitsstunden.
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Summary_Sheet.png)
 
