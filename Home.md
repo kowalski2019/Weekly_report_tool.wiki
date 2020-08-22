@@ -24,12 +24,35 @@ Es wurde mit der Skriptsprache VBA (Visual Basic Application) entwickelt.
 
 
 # Die lesbaren Dateien
-    Nur CSV-Dateien aus der Jira-Webanwendung sind zugelassen.
+Nur CSV-Dateien aus der Jira-Webanwendung sind zugelassen. Das Tool ist dafür ausgelegt Dateien, welche aus Jira exportiert wurden, einzulesen. Hier wurde die Zeiterfassung in Jira mit Hilfe der Erweiterung "Tempo" durchgeführt.
 
 # Jira
-    ##Was ist Jira ?
-    ##Wie wird die richtige CSV-Datei aus Jira exportiert?
-    ##Das Aussehen der Datei
+## Export der CSV-Datei in Jira 
+Zunächst muss in der oberen Leiste der Menüpunkt "Tempo" gewählt werden, um dann zu "Berichte" zu gelangen.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Berichte_Oeffnen.png)
+
+Nun wird folgende Seite angezeigt. Hier kann nun ein neuer Bericht erstellt werden:
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/NeuenBerichtErstellen.png)
+
+Beim Erstellen eines neuen Berichtes muss ausgeählt werden nach welchen Parametern gruppiert werden soll. Hier wurde zuerst nach "Projekt", dann nach "Benutzer" und dann noch nach "Vorgänge" gruppiert.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/BerichtParameter.png)
+
+Es öffnet sich nun der Bericht mit der ausgewählten Gruppierung der Daten. Jetzt muss noch der Zeitraum eingestellt werden. Hier betrug der Zeitraum immer eine Woche. Der Start war ein Dienstag und das Ende der darauffolgende Montag.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/BerichtErstellenScreen.png)
+
+Es öffnen sich zwei Kalender, in denen die jeweiligen Datumsangaben ausgewählt werden können.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Zeitraum.png)
+
+Nun müssen die gewählten Daten noch exportiert werden. Hierfür muss auf den Export Button geklickt werden. Als Format wird CSV gewählt.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Export.png)
+
+## Das Aussehen der Datei
 
 # Wie wird ein neues Projekt mit dem Tool erstellt?
     Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht.
