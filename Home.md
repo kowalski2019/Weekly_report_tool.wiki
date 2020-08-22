@@ -1,33 +1,42 @@
 
-<center> **Wochenberichtstool Benutzeranleitung** </center>
+# Wochenberichtstool Benutzeranleitung
 
-# Einführung
+## Einführung
 
-Das Wochenberichtstool wurde in Sommer 2020 in Rahmen des SWTP-Projekts entwickelt, damit Zeiterfassungen pro Studenten effizient aufgeteilt werden.
-Das Tool liest eine bestimmte CSV-Datei ein und ordnet die Stunden,Vorgänge und Komponente jeder Person jeweils in ihr Blatt zu.
+Das Wochenberichtstool wurde in Sommer 2020 in Rahmen des SWTP-Projekts entwickelt, damit Zeiterfassungen für Studierende effizient ausgeführt und ausgewertet werden können.
+Das Tool liest eine bestimmte CSV-Datei ein und ordnet die Stunden, die eine Person gearbeitet hat, gruppiert nach Vorgängen und Komponenten jeder Person in ihr Blatt zu.
 Es wurde mit der Skriptsprache VBA (Visual Basic Application) entwickelt.
 
-# Portabilität des Tools
+## Portabilität des Tools
 
-    ## Linux-Umgebung
-     Das Tool hat auf diesem System die besten Leistungen mit LibreOffice, weil es auf
-     einem Linux-Rechner mit hilfe des Software " **LibreOffice** "" bis zum Fuß programmiert worden.  
+### Linux-Umgebung
+Das Tool hat unter Linux mit LibreOffice die beste Leistung , weil es auf einem Linux-Rechner mit Hilfe der Software " **LibreOffice** "" programmiert worden ist.  
 
-    ## Windows & Mac OS-Umgebung
-    Die funktionalität des Tools hier gestört, weil diese Betriebssysteme " **Microsoft Office** " verwendet.
-    Das Software unterstützt zwar VBA
-    Der QuelleCode kann uebertragen werden.
-    muss aber das Frontend angepasst werden un jeweils eine Taste an ihre entsprechende Function verbunden werden.
+### Windows & Mac OS-Umgebung
+Die Funktionalität des Tools ist hier gestört, weil diese Betriebssysteme " **Microsoft Office** " verwenden.
+Die Software unterstützt zwar VBA und der QuelleCode kann übertragen werden.
+Jedoch muss das Frontend angepasst werden und die Buttons müssen mit ihrer entsprechenden FunKtion verbunden werden.
 
-    * Anmerkungen: Die Mac OS Rechner können im Prinzip das Tool problemlos ausführen, weil das System zu Unix-Betriebssysteme
-                   gehört. Dafür wird das Software " **LibreOffice** " verwendet. 
+* Anmerkungen: Die Mac OS Rechner können im Prinzip das Tool problemlos ausführen, weil das System zu Unix-Betriebssysteme
+gehört. Dafür wird die Software " **LibreOffice** " verwendet. 
+
+## Software-Funktionen
+
+ - Die Dateien werden wöchentlich importiert.
+ - Das Tool merkt sich die Eröffnung der CSV-Datein bzw: ob es ein ertes Import.</br>
+    dadurch weißt es, ob es ein neues Projekt ist oder nicht. 
+ - Die Personen Sheets (Blätter) werden automatisch erstellt.
+ - Es Prüft immer bei einem Import die Namen der Personen, die aktuell an dem Projekt teilnehmen. Wenn ein neuer Name bzw. eine neue Benutzerkennung in der CSV Datei auftaucht (also eine neue Person sich dem Projekt anschließt), fügt das Tool automatisch die neue Person hinzu.
+ - Die letzte importierte Woche kann gelöscht werden.
+ - Eine oder mehrere Personen können gelöscht werden. Die gearbeiteten Stunden bleiben trotzdem im Projekt enthalten.
+ - Das ganze Projekt kann gelöscht werden, indem man auf die Taste " **REFRESH** " drückt.
 
 
-# Die lesbaren Dateien
-Nur CSV-Dateien aus der Jira-Webanwendung sind zugelassen. Das Tool ist dafür ausgelegt Dateien, welche aus Jira exportiert wurden, einzulesen. Hier wurde die Zeiterfassung in Jira mit Hilfe der Erweiterung "Tempo" durchgeführt.
+## Die importierbaren Dateien
+Nur CSV-Dateien aus der Jira-Webanwendung können eingelesen werden. Das Tool ist dafür ausgelegt Dateien, welche aus Jira exportiert wurden, einzulesen. Hier wurde die Zeiterfassung in Jira mit Hilfe der Erweiterung "Tempo" durchgeführt.
 
-# Jira
-## Export der CSV-Datei in Jira 
+## Jira
+### Export der CSV-Datei in Jira 
 Zunächst muss in der oberen Leiste der Menüpunkt "Tempo" gewählt werden, um dann zu "Berichte" zu gelangen.
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Berichte_Oeffnen.png)
@@ -52,30 +61,49 @@ Nun müssen die gewählten Daten noch exportiert werden. Hierfür muss auf den E
 
 ![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Export.png)
 
-## Das Aussehen der Datei
+## Bedienung des Tools
 
-# Wie wird ein neues Projekt mit dem Tool erstellt?
-    Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht.
+### Wie wird ein neues Projekt mit dem Tool erstellt?
+Dies wird automatisch bei dem ersten Import der CSV-Datei gemacht. Zu Beginn existieren nur die Blätter "home", "Team" und "Summary". "Team" und "Summary" sind zunächst leer. Sobald die erste CSV-Datei importiert wurde füllen sich diese beiden Blätter mit Daten und es werden Blätter für alle Personen, für die in der CSV Datei Arbeitsstunden enthalten sind, werden erzeugt.
 
-# Wichtig über das Tool zu wissen
-    - Die Blätter " **Team** ", " **home** " und " **Summary** " dürfen nicht gelöscht werden.
-    - Es darf keine weitere Sheets(Blätters) erstellt werden außer die, die vom Tool erstellt worden.
+### Bedienung
+#### Home Sheet
+Auf dem Home Sheet stehen für die verschiedenen Funktionen Buttons zur Verfügung. Mit "Update Sheets" kann eine neue CSV Datei, welche aus Jira exportiert wurde, importiert werden. Hierbei wird davon ausgegangen, dass die CSV Datei die Daten von einer Woche enthält. Die Wochennummerierung ist aufsteigend und beginnt bei 1. Mit jeder neu importierten CSV Datei wird eine Woche hinzugefügt.
+Mit "Remove Last Week" können die Daten der letzten Woche wieder gelöscht werden. Dies ist nützlich wenn beispielsweise ausversehen die falsche CSV Datei importiert wurde.
+Mit "Remove a Person's Sheet" kann das Blatt einer Person gelöscht werden.
+Mit "Refresh" werden alle importierten Daten gelöscht. Alle Blätter von Personen werden gelöscht.
 
-# Software-Funktionen
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Start_Wochenbericht.png)
 
- - Die Datein werden Wochentlich importiert.
- - Das Tool merkt sich die Eröffnung der CSV-Datein bzw: ob es ein ertes Import.</br>
-    dadurch weißt es, ob es ein neues Projekt ist oder nicht. 
- - Die Personen Sheets( Blätters) werden automatisch erstellt.
- - Es Prüft immer bei einem Import die Namen der Personen, die aktuel an das projekt teilnehmen und wenn eine neue Person in der CSV datei ist (heißt eine neue Person tretet das Projekt bei), fügt dann das Tool automatish die neue Person hinzu.
- - Die letzte importierte Woche kann gelöscht werden.
- - eine Person oder mehere Personen können gelöscht werden,</br>seine(ihre) gearbeite Stunden bleiben Trotzdem im Projekt fest.
- - Das ganze Projekt kann gelöscht werden, indem man auf die Taste " **REFRESH** " drückt.
 
- # Tipps & Infos
+#### Student Sheet
+Dieses Blatt enthält die Arbeitsstuden einer Person unterteilt nach den Wochen. Je Woche werden die Gesamtarbeitsstunden, die Stunden je Komponente und die Stunden je Vorgang berechnet und dargestellt.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Student_Sheet.png)
+
+
+#### Team Sheet
+Hier werden die Arbeitsstunden des gesamten Teams für die jeweilige Woche dargestellt. Hier werden die Anzahl der Gesamtarbeitsstunden, die Stunden je Komponente und die Stunden je Vorgang berechnet und dargestellt.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Team_Sheet.png)
+
+#### Summary Sheet
+Hier werden die Arbeitsstunden, welche bereits insgesamt in dem Projekt gearbeitet wurden, dargestellt. Zum einen werden die Gesamtarbeitsstunden pro Person und pro Komponent angzeeigt und zum anderen die Gesamtarbeitsstunden.
+
+![](https://raw.githubusercontent.com/kowalski2019/Weekly_report_tool/master/Doku/Summary_Sheet.png)
+
+
+
+
+### Wichtig über das Tool zu wissen
+- Die Blätter " **Team** ", " **home** " und " **Summary** " dürfen nicht gelöscht werden.
+- Es dürfen keine weiteren Sheets (Blätter) erstellt werden außer die, die vom Tool erstellt worden.
+
+
+
+## Tipps & Infos
  
-    - Wenn Sie sich der QuelleCode ansehen möchte, kann das VBA-IDE(Integrierte Entwicklungsumgebung) mit dieser Taste-Kombination
-     " **Alt + F11** " aufgemacht werden.
+- Wenn Sie sich den Quellcode ansehen möchten, kann die VBA-IDE (Integrierte Entwicklungsumgebung) mit der Taste-Kombination " **Alt + F11** " geöffnet werden.
 
-    - Das Wochenberichtstool kann unter diesem Link [Wochenberichtstool](https://github.com/kowalski2019/Weekly_report_tool) runtergeladen werden.
+- Das Wochenberichtstool kann unter diesem Link [Wochenberichtstool](https://github.com/kowalski2019/Weekly_report_tool) runtergeladen werden.
 
