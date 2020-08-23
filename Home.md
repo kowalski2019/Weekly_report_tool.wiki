@@ -1,6 +1,26 @@
 
 # Wochenberichtstool Benutzeranleitung
 
+**Inhalt**
+
+- [Einführung](#einführung)
+- [Portabilität des Tools](#portabilität-des-tools)
+  * [Linux-Umgebung](#linux-umgebung)
+  * [Windows & Mac OS-Umgebung](#windows---mac-os-umgebung)
+- [Software-Funktionen](#software-funktionen)
+- [Die importierbaren Dateien](#die-importierbaren-dateien)
+- [Jira](#jira)
+  * [Export der CSV-Datei in Jira](#export-der-csv-datei-in-jira)
+- [Bedienung des Tools](#bedienung-des-tools)
+  * [Wie wird ein neues Projekt mit dem Tool erstellt?](#wie-wird-ein-neues-projekt-mit-dem-tool-erstellt-)
+  * [Bedienung](#bedienung)
+    + [Home Sheet](#home-sheet)
+    + [Student Sheet](#student-sheet)
+    + [Team Sheet](#team-sheet)
+    + [Summary Sheet](#summary-sheet)
+  * [Wichtig über das Tool zu wissen](#wichtig-über-das-tool-zu-wissen)
+- [Tipps & Infos](#tipps---infos)
+
 ## Einführung
 
 Das Wochenberichtstool wurde in Sommer 2020 in Rahmen des SWTP-Projekts entwickelt, damit Zeiterfassungen für Studierende effizient ausgeführt und ausgewertet werden können.
