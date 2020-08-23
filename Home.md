@@ -34,11 +34,11 @@ Das Tool hat unter Linux mit LibreOffice die beste Leistung , weil es auf einem 
 
 ### Windows & Mac OS-Umgebung
 Die Funktionalität des Tools ist hier gestört, weil diese Betriebssysteme " **Microsoft Office** " verwenden.
-Die Software unterstützt zwar VBA und der QuelleCode kann übertragen werden.
+Die Software unterstützt aber VBA, der QuelleCode kann dann übertragen werden.
 Jedoch muss das Frontend angepasst werden und die Buttons müssen mit ihrer entsprechenden FunKtion verbunden werden.
 
-* Anmerkungen: Die Mac OS Rechner können im Prinzip das Tool problemlos ausführen, weil das System zu Unix-Betriebssysteme
-gehört. Dafür wird die Software " **LibreOffice** " verwendet. 
+* Anmerkungen
+ - Um das Tool auf diese Betriebssysteme benutzen zu können, muss **LibreOffice** extra heruntergeladen werden.
 
 ## Software-Funktionen
 
@@ -125,4 +125,5 @@ Hier werden die Arbeitsstunden, welche bereits insgesamt in dem Projekt gearbeit
 - Wenn Sie sich den Quellcode ansehen möchten, kann die VBA-IDE (Integrierte Entwicklungsumgebung) mit der Taste-Kombination " **Alt + F11** " geöffnet werden.
 
 - Das Wochenberichtstool kann unter diesem Link [Wochenberichtstool](https://github.com/kowalski2019/Weekly_report_tool) runtergeladen werden.
+- LibreOffice ist herunterladbar unter diesem Link [LibreOffice](https://de.libreoffice.org/download/download)
 
