@@ -37,7 +37,7 @@ Die Funktionalität des Tools ist hier gestört, weil diese Betriebssysteme " **
 Die Software unterstützt aber VBA, der QuelleCode kann dann übertragen werden.
 Jedoch muss das Frontend angepasst werden und die Buttons müssen mit ihrer entsprechenden FunKtion verbunden werden.
 
-* Anmerkungen
+#### Anmerkungen
  - Um das Tool auf diese Betriebssysteme benutzen zu können, muss **LibreOffice** extra heruntergeladen werden.
 
 ## Software-Funktionen
