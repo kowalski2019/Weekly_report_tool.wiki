@@ -125,5 +125,5 @@ Hier werden die Arbeitsstunden, welche bereits insgesamt in dem Projekt gearbeit
 - Wenn Sie sich den Quellcode ansehen möchten, kann die VBA-IDE (Integrierte Entwicklungsumgebung) mit der Taste-Kombination " **Alt + F11** " geöffnet werden.
 
 - Das Wochenberichtstool kann unter diesem Link [Wochenberichtstool](https://github.com/kowalski2019/Weekly_report_tool) runtergeladen werden.
-- LibreOffice ist herunterladbar unter diesem Link [LibreOffice](https://de.libreoffice.org/download/download)
+- LibreOffice ist herunterladbar unter diesem Link [LibreOffice](https://newdesign.libreoffice.org/download/libreoffice-stable/)
 
